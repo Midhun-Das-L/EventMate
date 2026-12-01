@@ -1,5 +1,11 @@
 # EventMate 🎟️ — an MCP server for organising events with Claude
 
+[![CI](https://github.com/Midhun-Das-L/EventMate/actions/workflows/ci.yml/badge.svg)](https://github.com/Midhun-Das-L/EventMate/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-server-6b4fbb)
+![Claude](https://img.shields.io/badge/works%20with-Claude-c2410c)
+![Storage](https://img.shields.io/badge/storage-SQLite-003B57?logo=sqlite&logoColor=white)
+
 EventMate gives Claude a small, persistent "event desk". You can use it for any gathering:
 **meetups, workshops, hackathons, college fests, birthday parties, weddings, team offsites and trips.**
 Ask Claude in plain language ("add these 20 people", "who hasn't arrived yet?",
@@ -21,7 +27,7 @@ It also has a **resource** `eventmate://events/{id}/summary` (a Markdown brief) 
 ## Install
 
 ```bash
-git clone -b ccr-3b5e7e94-wmx1q8 https://github.com/Midhun-Das-L/EventMate.git && cd EventMate
+git clone https://github.com/Midhun-Das-L/EventMate.git && cd EventMate
 uv venv && uv pip install -e ".[dev]"     # or: pip install -e ".[dev]"
 ```
 
@@ -66,3 +72,7 @@ To inspect the server interactively: `uv run mcp dev src/eventmate/server.py`, o
 ```
 
 The tests drive the server in-process and over real stdio, which is the same transport Claude uses.
+
+## License
+
+MIT
